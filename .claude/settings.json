@@ -1,0 +1,59 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(/notes/**)",
+      "Bash(git status)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "Bash(.venv/Scripts/python.exe manage.py check)",
+      "Bash(.venv/Scripts/python.exe manage.py test)",
+      "Bash(.venv/Scripts/python.exe manage.py test *)",
+      "Bash(.venv/Scripts/python.exe manage.py migrate --plan)",
+      "Bash(.venv/Scripts/python.exe manage.py showmigrations)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py check)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py test)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py test *)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py migrate --plan)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py showmigrations)"
+    ],
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git tag *)",
+      "Bash(.venv/Scripts/python.exe manage.py migrate)",
+      "Bash(.venv/Scripts/python.exe manage.py migrate *)",
+      "Bash(.venv/Scripts/python.exe manage.py makemigrations *)",
+      "Bash(.venv/Scripts/python.exe manage.py runserver *)",
+      "Bash(.venv/Scripts/python.exe manage.py load_initial_data *)",
+      "Bash(.venv/Scripts/python.exe -m pip *)",
+      "Bash(pip *)",
+      "Bash(docker *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git tag *)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py migrate)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py migrate *)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py makemigrations *)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py runserver *)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py load_initial_data *)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe -m pip *)",
+      "PowerShell(docker *)"
+    ],
+    "deny": [
+      "Edit(/tests/baseline/**)",
+      "Edit(/bakerydemodb)",
+      "Edit(/media/**)",
+      "Edit(/.venv/**)",
+      "Bash(git push *)",
+      "Bash(git reset --hard *)",
+      "Bash(git checkout -- *)",
+      "Bash(git clean *)",
+      "Bash(.venv/Scripts/python.exe manage.py flush *)",
+      "PowerShell(git push *)",
+      "PowerShell(git reset --hard *)",
+      "PowerShell(git checkout -- *)",
+      "PowerShell(git clean *)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py flush *)"
+    ]
+  }
+}
